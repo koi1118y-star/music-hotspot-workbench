@@ -1,5 +1,7 @@
 # 大冰的小屋 · 音乐热点工作台 Skill
 
+**标签**　大冰的小屋
+
 每天把**热门歌曲、飙升 BGM、可跟的话题和适合复拍的短视频**整理成一份可按日期切换的网页。适合弹唱、音乐号和短视频创作者在选题前一起查榜单、原声和参考拍法。
 
 [下载 Codex Skill](./music-hotspot-workbench-codex.zip?raw=true) · [下载 WorkBuddy Skill](./music-hotspot-workbench-workbuddy.zip?raw=true) · [查看技能说明](./SKILL.md)
